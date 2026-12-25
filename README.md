@@ -33,4 +33,6 @@ npm test
 npm run build
 ```
 
+The production build is published to GitHub Pages at [https://nahiphog.github.io/SoothFootCool/](https://nahiphog.github.io/SoothFootCool/) on every push to `main`.
+
 Choose a variant and a digging method, then use `Generate` for a fresh completed grid and a unique-solution dug puzzle. Digging can remove single cells or symmetric pairs: 180° double, main diagonal, anti-diagonal, horizontal mirror, or vertical mirror. The dug puzzle and completed grid appear side by side. Digit filters and cell clicks highlight matching values on both grids. `Copy` writes the dug puzzle with `.` for blanks, or the completed grid as plain text.
